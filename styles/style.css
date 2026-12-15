@@ -182,12 +182,10 @@ h2{
   justify-content: space-between;
   box-sizing: border-box;
   background-color: #f2f2f2;
-  position:relative;
 }
 
 .events__content {
   flex-basis: 580px;
-  border: red solid 1px;
   
 }
 
@@ -241,13 +239,11 @@ h2{
 }
 
 .events__cover {
-  flex-grow: 1;
+   flex-grow: 1;
   flex-shrink: 0;
   flex-basis: 780px;
   max-width: 780px;
-  position: absolute;
-  right: 1px;
-  border: red 1px solid;
+  position: relative; 
 }
 
 .events__image {
@@ -255,7 +251,7 @@ h2{
 }
 
 .person {
-   position: relative;
+   position: absolute;
   display: flex;
   align-items: center;
   flex-direction: column;
@@ -263,26 +259,28 @@ h2{
 }
 
 .person_name_feynman {
-  position: absolute;
+  top: -30px;
   left: 319px;
-  top: 1px;
-  z-index: 1;
 }
 
 .person_name_burbidge {
-  /* Use os valores corretos das propriedades top/right/bottom/left para posicionar o elemento */
+ top: 96px;
+right: 125px;
 }
 
 .person_name_cannon {
-  /* Use os valores corretos das propriedades top/right/bottom/left para posicionar o elemento */
+  bottom: 18px;
+  right: 216px;
 }
 
 .person_name_mitchell {
-  /* Use os valores corretos das propriedades top/right/bottom/left para posicionar o elemento */
+  left: 142px;
+  bottom: 82px;
 }
 
 .person_name_tarter {
-  /* Use os valores corretos das propriedades top/right/bottom/left para posicionar o elemento */
+  left: 159px;
+  top: 96px;
 }
 
 .person__image {
@@ -304,5 +302,4 @@ h2{
 .person__caption {
    text-align: center;
   font-size: 14px;
-  margin: 0; 
-}
+  margin: 0; }
