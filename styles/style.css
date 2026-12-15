@@ -56,6 +56,9 @@ h2{
   font-weight: bold;
 }
 /*Elemento flexivel para a area principal do cabeçalho*/
+.headre__content{
+  display: flex;
+}
 #header__content {
   display: flex;
   justify-content: space-between;
@@ -80,6 +83,9 @@ h2{
   max-width: 636px;
 }
 /*Elemento da assinatura de cabeçalho*/
+.header__footer{
+  margin-top: auto;
+}
 #header__footer {
   margin-top: auto;
   width: 100%;
