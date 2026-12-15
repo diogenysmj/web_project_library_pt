@@ -56,7 +56,7 @@ h2{
   font-weight: bold;
 }
 /*Elemento flexivel para a area principal do cabeçalho*/
-.headre__content{
+.header__content{
   display: flex;
 }
 #header__content {
