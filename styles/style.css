@@ -357,17 +357,13 @@ right: 125px;
   position: relative;
   box-sizing: border-box;
   height: 320px;
+  padding: 60px 80px;
 }
 .footer__column{
   position: absolute;
 }
-.footer__column_position_logo{
-  top: 60px;
-  left: 80px;
-}
 .footer__column_content_hours{
 right: 240px;
-top: 60px;
 list-style-type: none;
 display: flex;
 flex-direction: column;
@@ -376,7 +372,6 @@ gap: 16px;
 .footer__column_content_social{
   list-style: none;
   right: 80px;
-  top: 60px;
   list-style-type: none;
   display: flex;
   flex-direction: column;
