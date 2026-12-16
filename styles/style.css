@@ -359,9 +359,12 @@ right: 125px;
   box-sizing: border-box;
   padding: 60px 80px;
 }
-
+.footer__columns{
+}
 .footer__column{
   position: absolute;
+}
+.footer__logo{
 }
 .footer__column_content_hours{
 right: 240px;
@@ -376,7 +379,8 @@ gap: 20px;
   list-style-type: none;
   display: flex;
   flex-direction: column;  
-  
+}
+.footer__social-icon{
 }
 .footer__list{
   list-style: none;
