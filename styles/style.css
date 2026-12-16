@@ -303,3 +303,105 @@ right: 125px;
    text-align: center;
   font-size: 14px;
   margin: 0; }
+
+.membership {
+  padding: 100px 0 140px;
+  background-color: #057bf2;
+  color: #ffffff;
+}
+
+.membership__title {
+  max-width: 574px;
+  margin: 0 auto;
+  text-align: center;
+  font-size: 44px;
+  font-weight: 500;
+  line-height: 52px;
+}
+
+.membership__steps {
+  list-style-type: none;
+  padding: 0;
+  margin: 100px 0 0;
+  flex-basis: 1080px;
+  display: flex;
+  justify-content: center;
+}
+
+.step {
+  width: 220px;
+  gap: 40px;
+}
+
+.step__title {
+  margin: 0;
+  font-size: 20px;
+  line-height: 30px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+}
+
+.step__icon {
+  margin-left: 20px;
+}
+
+.step__description {
+  margin: 10px 0 0;
+}
+
+.footer{
+  background-color: #1f1f1f;
+  color: #fff;
+  display: flex;
+  position: relative;
+  box-sizing: border-box;
+  height: 320px;
+}
+.footer__column{
+  height: 80px;
+  width: 58px;
+  position: absolute;
+  left: 80px;
+  top: 60px;
+}
+.footer__column_content_hours{
+position: absolute;
+right: 240px;
+top: 60px;
+list-style-type: none;
+display: flex;
+flex-direction: column;
+gap: 16px;
+}
+.footer__column_content_social{
+  list-style: none;
+  position: absolute;
+  right: 80px;
+  top: 60px;
+  list-style-type: none;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  
+}
+.footer__column-heading{
+  font-size: 20px;
+  margin-bottom: 4px;
+}
+.footer__column-link{
+display: flex;
+gap: 10px;
+}
+a{
+  color: #fff;
+  text-decoration: none;
+}
+a:hover{
+  color: #838383;
+}
+.footer__copyright{
+  position: absolute;
+  bottom: 60px;
+  left: 80px;
+}
