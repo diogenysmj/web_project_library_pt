@@ -368,16 +368,22 @@ right: 240px;
 list-style-type: none;
 display: flex;
 flex-direction: column;
-gap: 16px;
+gap: 20px;
 }
 .footer__column_content_social{
-  list-style: none;
+  gap: 20px;
   right: 80px;
   list-style-type: none;
   display: flex;
-  flex-direction: column;
-  gap: 16px;
+  flex-direction: column;  
   
+}
+.footer__list{
+  list-style: none;
+  margin-top: 4px;
+  display: flex;
+  flex-direction: column;  
+  gap: 16px;
 }
 .footer__column-heading{
   font-size: 18px;
