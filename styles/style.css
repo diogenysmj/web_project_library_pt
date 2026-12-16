@@ -351,15 +351,16 @@ right: 125px;
 }
 
 .footer{
+  height: 320px;
   background-color: #1f1f1f;
   color: #fff;
   display: flex;
   position: relative;
   box-sizing: border-box;
-  height: 320px;
   padding: 60px 80px;
 }
-.footer__columns{
+
+.footer__column{
   position: absolute;
 }
 .footer__column_content_hours{
