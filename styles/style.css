@@ -374,7 +374,6 @@ right: 125px;
 .footer__column_content_hours{
   top: 0px;
   left: auto;
-  position: absolute;
 list-style-type: none;
 display: flex;
 flex-direction: column;
@@ -383,6 +382,7 @@ right: 80px;
 
 }
 .footer__column_content_social{
+  margin-left: 80px;
   gap: 20px;
   list-style-type: none;
   display: flex;
