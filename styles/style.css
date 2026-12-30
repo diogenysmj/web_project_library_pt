@@ -58,11 +58,9 @@ h2{
 /*Elemento flexivel para a area principal do cabeçalho*/
 .header__content{
   display: flex;
-}
-#header__content {
-  display: flex;
   justify-content: space-between;
 }
+
 /*Elemento para titulo*/
 .header__title {
   max-width: 635px;
@@ -85,15 +83,13 @@ h2{
 /*Elemento da assinatura de cabeçalho*/
 .header__footer{
   margin-top: auto;
-}
-#header__footer {
-  margin-top: auto;
   width: 100%;
   display: flex;
   align-items: center;
   justify-content: flex-end;
   box-sizing: border-box;
 }
+
 /*Elemento de estilização do texto*/
 .header__address {
   margin: 0;
@@ -357,25 +353,37 @@ right: 125px;
   display: flex;
   position: relative;
   box-sizing: border-box;
-  padding: 60px 80px;
 }
 .footer__columns{
+  height: 200px;
+  flex-basis: 100%;
+  margin: 60px 80px;
+  display: flex;
+  justify-content: space-between;
+  border: red solid 1px;
+  gap: 80px;
+  position: relative;
 }
 .footer__column{
-  position: absolute;
+  gap: 80px;
 }
 .footer__logo{
+  left: 0;
+  top: 0;
 }
 .footer__column_content_hours{
-right: 240px;
+  top: 0px;
+  left: auto;
+  position: absolute;
 list-style-type: none;
 display: flex;
 flex-direction: column;
 gap: 20px;
+right: 80px;
+
 }
 .footer__column_content_social{
   gap: 20px;
-  right: 80px;
   list-style-type: none;
   display: flex;
   flex-direction: column;  
